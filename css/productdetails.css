@@ -1,0 +1,488 @@
+@import url("bootstrap.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&display=swap");
+*{
+    box-sizing: border-box;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin-bottom: 0;
+}
+img{
+    width: 100%;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: "Quattrocento", serif;
+}
+/* start topbar */
+.top-bar{
+    background-color: #ede9a0;
+    padding: 1px 15px; 
+}
+.top-bar .column{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+}
+.top-bar .column-1{
+    gap: 30px;
+}
+.top-bar .column-1 a i{
+    font-size: 13px;
+}
+.top-bar a,p,h6,ul{
+    color: #042436;
+    font-size: 13px;
+}
+.top-bar .col-lg-4 h6,ul,li{
+    display: inline-block;
+} 
+.top-bar .column-3{
+    display: flex;
+    justify-content: end;
+} 
+.top-bar .column-2{
+    margin-left: 30px;
+    gap: 10px;
+}
+.top-bar .column-2 a{
+    position: relative;
+}
+.top-bar .column-2 a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border: 0.5px solid #042436; 
+    width: 100%;
+}
+
+/* end topbar */
+
+/* start navbar */
+.header{
+    padding: 10px 0;
+}
+.header img{
+    width: 120px;
+}
+.header .small-img{
+    width: 15px;
+}
+.header .icons{
+    display: flex;
+    gap: 30px;
+}
+.header .icons a i{
+    color: black;
+    font-size: 20px;
+}
+.header .navbar-nav .nav-link{
+    color: #042436;
+    font-size: 15px;
+    padding: 0 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+/* end navbar */
+
+
+.product{
+    padding: 50px 0;
+}
+.product .small-photos img{
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+.product .details h1{
+    font-size: 36px;
+    line-height: 1.3;
+}
+.product .details .rates{
+    padding: 20px 0;
+    color: gray;
+    font-size: 12px;
+}
+.product .details h3{
+    font-weight: 600;
+}
+.product .details .paragraph{
+    padding: 10px 0;
+}
+.product .details p{
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 0;
+}
+.product .details .condtions{
+    padding: 20px 0;
+}
+.product .details .icons{
+    padding: 20px 0;
+}
+.product .details .btn-product{
+    padding: 15px 90px;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+.product .btn-primary{
+    padding: 15px 70px;
+    width: 70%;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+.product .btn-1{
+    margin-left: 100px;
+}
+.product .btn-2{
+    width: 100%;
+}
+.product .details .condtions label{
+    font-size: 17px;
+    color: #000;
+}
+.product .details .condtions label a{
+    color: gray;
+    border-bottom: 1px solid gray;
+}
+.product .details .icons{
+    display: flex;
+    gap: 30px;
+}
+.product .details .icons i{
+    padding: 0 10px;
+}
+.product .details .icons a{
+    color: #000;
+    text-transform: capitalize;
+}
+.product .details h4 i{
+    padding: 0 10px;
+    color: lightgreen;
+}
+.product .details .pick-up h6{
+    margin-left: 40px;
+    padding: 10px 0;
+} 
+.product .details .pick-up{
+    margin-top: 15px;
+}
+.product .details .pick-up a{
+    margin-left: 40px;
+    color: gray;
+    border-bottom: 1px solid gray;
+}
+.product .details .vendor span{
+    color: gray;
+}
+.product .details .vendor h5{
+    display: inline-block;
+    font-size: 15px; 
+    padding: 0 10px;
+}
+.product .details .rewards{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(238, 247, 241, 1);
+    padding: 15px 0;
+    margin: 25px 0;
+}
+.product .details .rewards i{
+    padding: 0 25px;
+    font-size: 30px;
+}
+.product .details .list li{
+    display: block;
+    font-size: 18px;
+    padding: 10px 0;
+}
+.product .details .list i{
+    padding: 0 20px;
+}
+.product .details .accordion li{
+    display: block;
+}
+
+
+
+.nav{
+    padding: 50px 40px;
+}
+.nav .links a{
+    padding: 0 25px;
+    font-size: 18px;
+    color: #000;
+}
+.nav p{
+    font-size: 20px;
+    width: 70%;
+    margin-top: 20px;
+    color: #000;
+}
+
+.steps{
+    background-color: #fbf4e9;
+    padding: 80px 40px;
+}
+.steps .text h2{
+    margin: 25px 0;
+    font-size: 40px;
+}
+.steps .step-text h5{
+    padding: 15px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+.steps .step-text h3{
+    padding: 10px 0;
+    font-size: 30px;
+}
+.steps .step-text p{
+    font-size: 17px;
+}
+
+
+
+.skincare .col-lg-6{
+    padding: 0;
+}
+.skincare .row{
+    align-items: center;
+}
+.skincare{
+    padding: 80px 0;
+}
+.skincare .skincare-text{
+    background-color: #ede9a0;
+    padding: 93px 30px;
+}
+.skincare .skincare-text h2{
+    font-size: 40px;
+    line-height: 1.4;
+}
+.skincare .skincare-text p{
+    font-size: 20px;
+    line-height: 1.8;
+    padding: 30px 0;
+}
+.skincare .btn-primary{
+    padding: 12px 70px;
+    border-radius: 0;
+    margin-top: 20px;
+    background-color: #000;
+    border: 1px solid #000;
+}
+
+
+.one-product{
+    padding: 80px 0;
+    background-color: #f7f7f7;
+}
+.one-product .row{
+    padding: 0 30px;
+}
+.one-product img{
+    padding: 10px 15px;
+}
+.one-product .text{
+    margin-top: 10px;
+}
+.one-product .text h5{
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 0.1em;
+    color: #868686;
+    text-transform: uppercase;
+}
+.one-product .text .stars i{
+    color: #14344a;
+    font-size: 13px;
+    margin: 35px 0;
+}
+.one-product .text h4{
+    font-size: 28px;
+    line-height: 1.4;
+    width: 82%;
+    text-transform: capitalize;
+}
+.one-product .text h6{
+    font-size: 19px;
+    line-height: 26px;
+    color: black;
+    margin-top: 20px;
+}
+
+.review{
+    background-color: #fbf4e9;
+    padding: 40px 0 20px 0;
+}
+.review .text h3{
+    text-align: center;
+}
+.review .section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    padding: 30px 0;
+}
+.review .section i{
+    color: yellow;
+}
+.review .section .btn-primary{
+    padding: 13px 30px 13px 90px;
+    border-radius: 0;
+    background-color: #000;
+    border: 1px solid black;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.5s;
+}
+.review .section .btn-primary:hover{
+    background-color: #252525;
+    border: 1px solid #252525;
+}
+
+/* start footer */
+.footer{
+    padding: 50px 30px;
+}
+.footer .column li{
+    display: block;
+}
+.footer .column h4{
+    font-size: 14px;
+    font-weight: 600;
+    color: #042436;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.footer .column p{
+    font-size: 16px;
+    color: #042436;
+    line-height: 1.8;
+}
+.footer .column ul{
+    padding: 0;
+}
+.footer .column a{
+    font-size: 16px;
+    line-height: 2.5;
+    color: #042436;
+}
+.footer .column h3{
+    font-size: 36px;
+    line-height: 1.3;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+.footer .column .form-control{
+    border-radius: 0;
+    line-height: 35px;
+    margin: 15px 0;
+    border: 1px solid #042436;
+}
+::placeholder{
+    text-transform: capitalize;
+}
+.footer .column .btn5{
+    padding: 13px 80px;
+    background-color: #042436;
+    border: 1px solid #042436;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 15px;
+    transition: all 0.5s;
+}
+.footer .column .btn5:hover{
+    background-color: #252525;
+    border: 1px solid #252525;
+}
+.footer .column .social{
+    margin-top: 30px;
+    display: flex;
+    gap: 25px;
+}
+.final{
+    background-color: #aecbaf;
+    padding: 10px 0; 
+}
+.final p{
+    color: #000;
+    font-size: 18px;
+}
+.final .row{
+    justify-content: center;
+    text-align: center;
+}
+.line2{
+    border-top: 1px solid #042436;
+    margin-top: 80px;
+}
+
+@media screen and (max-width:768px){
+    .product .btn-1 {
+        padding: 12px 20px;
+    }
+    .product .details .condtions label {
+        font-size: 16px;
+    }
+    .product .details .list li {
+        font-size: 15px;
+    }
+    .nav{
+        padding: 50px 10px;
+    }
+    .skincare .skincare-text{
+        padding: 10px 30px;
+    }
+    .skincare .skincare-text p{
+        padding: 0;
+    }
+    .top-bar .display-none{
+        display: none;
+    }
+    .top-bar{
+        padding: 10px 15px;
+    }
+    .top-bar .column-2 {
+        justify-content: center;
+        margin-left: 0;
+    }
+    .product .small-photos img{
+        padding: 0;
+    }
+}
+@media screen and (max-width:600px){
+    .nav p{
+        width: 100%;
+    }
+    .nav .links a{
+        padding: 0 10px;
+    }
+    .steps{
+        padding: 20px 10px;
+    }
+    .steps .step{
+        margin-bottom: 20px;
+    }
+    .skincare .col-lg-6{
+        padding: 10px;
+    }
+    .one-product .text h4{
+        width: 100%;
+    }
+    .review .section .btn-primary{
+        padding: 5px 15px 5px 30px;
+    }
+}
